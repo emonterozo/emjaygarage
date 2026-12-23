@@ -4,7 +4,9 @@
   "timezone": "Asia/Manila",
   "schedule": ["* 6-9 * * 1"],
   "labels": ["dependencies"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "rangeStrategy": "auto",
   "prConcurrentLimit": 5,
   "prHourlyLimit": 2,
